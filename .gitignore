@@ -1,0 +1,21 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Personal database credentials
+.env
+
+# Student records
+data/students.txt
+
+# VS Code settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
